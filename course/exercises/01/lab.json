@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "What AI governance is, and why it matters",
+  "description": "Write the risks of an AI system as code: score each one by likelihood and impact, give it an accountable owner, and let a check find the gaps before a person has to.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement score, rating, problems and top_risks in main.py, then run the tests."
+}

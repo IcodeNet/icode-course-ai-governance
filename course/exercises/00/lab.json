@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Start here: the goal, the ideas and the path",
+  "description": "What AI governance is for, what bias, explainability, accountability and compliance mean, and which questions one automated loan decision cannot yet answer.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement unanswered_questions and evidence_score in main.py, then run the tests."
+}
