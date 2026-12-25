@@ -1,1 +1,6 @@
-{ "hosts": [], "why": {} }
+{
+  "hosts": ["ico.org.uk"],
+  "why": {
+    "ico.org.uk": "The Information Commissioner's Office site refuses automated requests with HTTP 403, so the checker cannot read it. The ICO is the UK's data protection regulator and the official source for UK GDPR guidance. Each ico.org.uk link in the course was confirmed in a web search on 25 Dec 2026. Review by 25 Jun 2027: open every ico.org.uk link by hand, and remove this entry if the site answers the checker again."
+  }
+}
