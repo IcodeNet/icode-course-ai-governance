@@ -9,7 +9,7 @@ Module 1 started from one decision that could answer none of the questions peopl
 | Start here | A decision record answers none of the questions people ask | A check of which questions a record can answer | Record the owner, the checks and the documents beside every decision |
 | 1. What AI governance is | Nobody owns the risks | A risk register as code, with scores, bands, owners and a gap check | Review the register with the owners, and run its check in CI |
 | 2. Measuring bias | "The model never sees the group" sounds fair | A fairness report: selection and true positive rates, two differences, a tolerance | Measure on every release, and on live decisions as they come in |
-| 3. Reducing bias | A measured gap with no fix | Reweighting and group thresholds, each measured, with their costs | Prefer fixes that do not use the group at decision time; take legal advice before using it |
+| 3. Reducing bias | A measured gap with no fix | Reweighting and group thresholds, each measured, with their costs | Prefer fixes that do not use the group at decision time; remember that a gap without the group can still be indirect discrimination; take legal advice before going live |
 
 ## Check questions
 
@@ -42,7 +42,7 @@ explanation: >-
 ```question
 id: best-fix
 prompt: In your own words, after lesson 3, which fix would you try first for a live lending system, and why?
-answer: First, remove or replace the proxy and improve the data, then reweighting, because neither uses the group when a person is scored. A threshold for each group closes the gap, but it decides partly by group and needs legal advice before live use.
+answer: First, remove or replace the proxy and improve the data, then reweighting, because neither uses the group when a person is scored. A threshold for each group closes the gap, but it decides partly by group and needs legal advice before live use. Even the first two fixes need the gap measured again and legal advice, because a model that never sees the group can still be indirect discrimination.
 explanation: >-
   The experiment in lesson 3 showed that removing the area score alone brings both gaps inside the tolerance.
   Good data and simple fixes often beat clever methods.
