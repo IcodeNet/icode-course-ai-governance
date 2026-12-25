@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Measuring bias",
+  "description": "Train a loan model on invented past decisions, then measure whether it treats two groups alike: selection rates, demographic parity and equal opportunity, in plain numpy.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement selection_rate, true_positive_rate, fairness_report and within_tolerance in main.py, then run the tests."
+}

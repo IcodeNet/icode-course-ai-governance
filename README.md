@@ -18,13 +18,15 @@ The examples follow an invented lender, called Example Lender, and its model tha
 |---|---|---|---|---|
 | – | Start here | The goal, the main terms and the path | A check of which questions one decision can answer | Written |
 | 1 | What AI governance is, and why it matters | Risk levels, owners and accountability | A risk register as code, with a check for gaps | Written |
-| 2 | Measuring bias | Fairness metrics: demographic parity and equal opportunity | A fairness report on invented loan decisions | Coming next |
-| 3 | Reducing bias | Reweighting and adjusting the decision threshold | The same report before and after each fix | Coming next |
+| 2 | Measuring bias | Fairness metrics: demographic parity and equal opportunity | A fairness report on invented loan decisions | Written |
+| 3 | Reducing bias | Reweighting and adjusting the decision threshold | The same report before and after each fix | Written |
 | 4 | Explaining decisions | Global and local explanations | Permutation importance and a one-applicant explanation | Coming next |
 | 5 | Model cards and datasheets | A one-page record of a model and its limits | A model card generated from code | Coming next |
 | 6 | The EU AI Act and UK rules in practice | Risk categories and required documents | A system mapped to its categories, with official sources | Coming next |
 | 7 | Privacy | UK GDPR basics and a data protection impact assessment (DPIA) | A filled-in DPIA and personal-data redaction | Coming next |
 | 8 | Governance in the pipeline | A release gate | A CI check that fails when fairness or documents fail | Coming next |
+
+Module 1 (lessons 1 to 3) ends with a recap step, [Recap: what we learned](course/exercises/09/README.md), which goes back over what each lesson solved and what changes in production. It has no hands-on.
 
 ## Where this course fits
 

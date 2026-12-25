@@ -13,7 +13,7 @@ every applicant:
 - ``would_repay``: whether the applicant would in fact have repaid. It depends only on money and history, never on
   the group. The lessons use it to ask whether the model treats equally good applicants equally.
 
-``group`` stands for a protected characteristic, such as age band or ethnicity: a fact about a person that the law
+``group`` stands for a protected characteristic, such as ethnicity or sex: a fact about a person that the law
 says must not be the reason for worse treatment. It is "A" or "B" here, so no real group is described.
 """
 
