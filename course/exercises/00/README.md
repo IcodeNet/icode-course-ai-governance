@@ -17,7 +17,7 @@ Lessons 6-7   the rules: EU AI Act, UK GDPR, an impact assessment
 Lesson 8      governance in the pipeline: a release gate in CI
 ```
 
-Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
+Lesson 1 is written. Lessons 2 to 8 are planned.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and small classes). You need no machine learning: lesson 2 trains its one model in three lines and explains each one. You need no legal training either. This course explains what the rules ask in plain English, and it is not legal advice.
 
