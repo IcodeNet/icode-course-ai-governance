@@ -22,7 +22,7 @@ The aim is not a perfect score. It is to know what each fix changes, what it cos
 weight = P(g) × P(y) / P(g and y)
 ```
 
-P(g) is the share of rows in group *g*, P(y) the share with label *y*, and P(g and y) the share with both. If group and label were unrelated, P(g and y) would equal P(g) × P(y) and every weight would be 1. The method is from [Data preprocessing techniques for classification without discrimination](https://doi.org/10.1007/s10115-011-0463-8) (Kamiran and Calders, 2012). scikit-learn models take the weights through `sample_weight` in `fit`, as `train_model` does.
+P(g) is the share of rows in group *g*, P(y) the share with label *y*, and P(g and y) the share with both. If group and label were unrelated, P(g and y) would equal P(g) × P(y) and every weight would be 1. The method is from the paper "Data preprocessing techniques for classification without discrimination" (Kamiran and Calders, in the journal Knowledge and Information Systems, 2012). scikit-learn models take the weights through `sample_weight` in `fit`, as `train_model` does.
 
 Reweighting changes what the model learns, not how it decides, and it never uses the group when a new applicant is scored. Its limit is that the model still learns only from facts it can see. Here it can lean on the area score less, but it cannot tell a good applicant from group B unless some fact shows it, so the gap shrinks without closing.
 
