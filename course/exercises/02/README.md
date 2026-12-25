@@ -8,7 +8,7 @@ Example Lender has only one source of training data: its own past decisions. Tho
 
 ## Theory
 
-**The data.** `course_support/loans.py` makes 2,000 invented applications with a fixed seed, so everyone gets the same rows. Each has five facts that the model may use: income, the share of income already spent on debt (`debt_ratio`), missed payments, years at the address, and a score for the applicant's area. Each also has a **group**, "A" or "B", standing for a protected characteristic such as age band or ethnicity. And it has two answers:
+**The data.** `course_support/loans.py` makes 2,000 invented applications with a fixed seed, so everyone gets the same rows. Each has five facts that the model may use: income, the share of income already spent on debt (`debt_ratio`), missed payments, years at the address, and a score for the applicant's area. Each also has a **group**, "A" or "B", standing for a protected characteristic such as ethnicity or sex. And it has two answers:
 
 | Column | What it means | What it is for |
 |---|---|---|
