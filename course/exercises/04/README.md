@@ -1,6 +1,6 @@
 # Recap: what we learned
 
-Module 0 started from one invented loan decision and asked five questions about it: who is accountable, is it fair, why did it decide this, what is the model for, and which rules apply. The record held the inputs, the score and the outcome, and it answered none of them. The rest of the course produces the facts that answer each one, in code, so that they are checked on every change.
+Module 0 starts from one invented loan decision and asks five questions about it: who is accountable, is it fair, why did it decide this, what is the model for, and which rules apply. The record holds the inputs, the score and the outcome, and it answers none of them. The rest of the course produces the facts that answer each one, in code, so that they are checked on every change.
 
 There is no hands-on in this step. `notes.md` is yours to fill in.
 
