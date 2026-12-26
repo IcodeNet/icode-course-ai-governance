@@ -1,8 +1,0 @@
-{
-  "schemaVersion": 1,
-  "title": "Reducing bias",
-  "description": "Reduce the bias that lesson 2 measured, two ways: reweight the training data, and set a decision threshold for each group. Measure each fix with the same fairness report, and count what it costs.",
-  "runtime": "python",
-  "entry": "main.py",
-  "task": "Implement reweighting_weights, threshold_for_rate and decide_with_thresholds in main.py, then run the tests."
-}
