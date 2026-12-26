@@ -34,7 +34,7 @@ Multiplying them gives a **risk score** from 1 to 25, and the score falls into a
 
 A system's tier decides how much evidence you need. The risk register is where that evidence starts.
 
-**Why in code?** A spreadsheet register is read when someone remembers to open it. A register in code is checked by a test every time the system changes, its history is in version control, and later lessons generate documents from it. The checks you write today, `problems(register)`, are the first part of the release gate in lesson 8.
+**Why in code?** A spreadsheet register is read when someone remembers to open it. A register in code is checked by a test every time the system changes, its history is in version control, and later lessons generate documents from it. The checks you write today, `problems(register)`, are the first part of the release gate, in the planned lesson on governance in the pipeline.
 
 ## Check questions
 

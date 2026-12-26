@@ -109,4 +109,4 @@ Three lines compare the model before and after each fix. Reweighting cuts the pa
 
 ## Recap and next
 
-You reduced a measured bias two ways and measured each one: reweighting, which acts before training and never uses the group to decide, and group thresholds, which close the gap but decide partly by group and so need legal care. You also checked what each fix cost. **Next:** the Module 1 recap brings steps 1.1 to 1.3 together. The planned lesson 4 then asks why the model decides as it does, which is how you would have found the area score without being told.
+You reduced a measured bias two ways and measured each one: reweighting, which acts before training and never uses the group to decide, and group thresholds, which close the gap but decide partly by group and so need legal care. You also checked what each fix cost. **Next:** the Module 1 recap brings steps 1.1 to 1.3 together. The planned lesson on explaining decisions then asks why the model decides as it does, which is how you would have found the area score without being told.
