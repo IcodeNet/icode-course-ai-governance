@@ -2,7 +2,7 @@
 
 ## Concept
 
-Lesson 2 measured the bias: Example Lender's model approves about 56% of group A and 22% of group B, and of the applicants who would repay, it approves 87% in group A and 39% in group B. Both gaps are far over the team's tolerance of 0.10. A measurement is only useful if you can act on it, so this lesson tries two fixes and measures each one with the same report.
+Step 1.2 measured the bias: Example Lender's model approves about 56% of group A and 22% of group B, and of the applicants who would repay, it approves 87% in group A and 39% in group B. Both gaps are far over the team's tolerance of 0.10. A measurement is only useful if you can act on it, so this lesson tries two fixes and measures each one with the same report.
 
 The aim is not a perfect score. It is to know what each fix changes, what it costs, and whether you are allowed to use it.
 
@@ -35,7 +35,7 @@ The thresholds are chosen on the **training rows** and checked on the **test row
 - **Accuracy.** Here both fixes are *more* right about who would repay, because the bias was in the past decisions, not in who repays. With real data a fix often costs some accuracy against the training label, and the team decides whether the trade is worth it.
 - **How much is lent.** The thresholds aim at the same overall approval rate as before, so the lender lends about as much. A fix that simply approves everyone closes every gap and ruins the lender.
 
-**Whether you may use it.** This is the most important point of the lesson. A threshold for each group decides a person's outcome partly by their group. In the UK, treating someone less favourably *because of* a protected characteristic is [direct discrimination](https://www.legislation.gov.uk/ukpga/2010/15/section/13) under the Equality Act 2010, even when the aim is to correct a bias, and positive action is allowed only in narrow cases. The model you started with raises a second question. It never sees the group, yet it approves group B far less often, through the area score, a proxy (a fact that stands in for the group). A rule applied to everyone that puts people who share a protected characteristic at a particular disadvantage can be [indirect discrimination](https://www.legislation.gov.uk/ukpga/2010/15/section/19) under section 19 of the same Act, unless the organisation can show it is a proportionate way to reach a legitimate aim. So the gap you measured in lesson 2 is itself a legal risk, not only the fix. Reweighting or removing the proxy reduces that risk but does not prove the model lawful. So teams use group thresholds to *measure* how far a fix can go, prefer fixes that never use the group at decision time (such as reweighting, better data, or removing a proxy), measure the gap again after the fix, and take legal advice before a model that decides about people goes live. Using the group to measure bias is a different matter: it involves personal data, and often special category data under UK GDPR, which the planned privacy lesson covers. This lesson is not legal advice.
+**Whether you may use it.** This is the most important point of the lesson. A threshold for each group decides a person's outcome partly by their group. In the UK, treating someone less favourably *because of* a protected characteristic is [direct discrimination](https://www.legislation.gov.uk/ukpga/2010/15/section/13) under the Equality Act 2010, even when the aim is to correct a bias, and positive action is allowed only in narrow cases. The model you started with raises a second question. It never sees the group, yet it approves group B far less often, through the area score, a proxy (a fact that stands in for the group). A rule applied to everyone that puts people who share a protected characteristic at a particular disadvantage can be [indirect discrimination](https://www.legislation.gov.uk/ukpga/2010/15/section/19) under section 19 of the same Act, unless the organisation can show it is a proportionate way to reach a legitimate aim. So the gap you measured in step 1.2 is itself a legal risk, not only the fix. Reweighting or removing the proxy reduces that risk but does not prove the model lawful. So teams use group thresholds to *measure* how far a fix can go, prefer fixes that never use the group at decision time (such as reweighting, better data, or removing a proxy), measure the gap again after the fix, and take legal advice before a model that decides about people goes live. Using the group to measure bias is a different matter: it involves personal data, and often special category data under UK GDPR, which the planned privacy lesson covers. This lesson is not legal advice.
 
 ## Check questions
 
@@ -89,7 +89,7 @@ explanation: >-
 
 ## Hands-on
 
-`main.py` holds lesson 2's report, written for you, and a `train_model` that takes weights. Write three functions, and read `test_main.py` first, because the tests are the specification:
+`main.py` holds step 1.2's report, written for you, and a `train_model` that takes weights. Write three functions, and read `test_main.py` first, because the tests are the specification:
 
 - `reweighting_weights(group, label)`: one weight per row, from the formula above.
 - `threshold_for_rate(scores, rate)`: the score from which the share `rate` of these scores is approved.
@@ -101,7 +101,7 @@ Press **Run tests**, and use **Compare** when you are stuck.
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/03
+cd .workshop/tracks/python/playgrounds/12
 python main.py
 ```
 
@@ -109,4 +109,4 @@ Three lines compare the model before and after each fix. Reweighting cuts the pa
 
 ## Recap and next
 
-You reduced a measured bias two ways and measured each one: reweighting, which acts before training and never uses the group to decide, and group thresholds, which close the gap but decide partly by group and so need legal care. You also checked what each fix cost. **Next:** the Module 1 recap brings lessons 1 to 3 together. The planned lesson 4 then asks why the model decides as it does, which is how you would have found the area score without being told.
+You reduced a measured bias two ways and measured each one: reweighting, which acts before training and never uses the group to decide, and group thresholds, which close the gap but decide partly by group and so need legal care. You also checked what each fix cost. **Next:** the Module 1 recap brings steps 1.1 to 1.3 together. The planned lesson 4 then asks why the model decides as it does, which is how you would have found the area score without being told.

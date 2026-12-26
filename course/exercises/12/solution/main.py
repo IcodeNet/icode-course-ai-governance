@@ -1,4 +1,4 @@
-"""Lesson 3: reduce the bias in Example Lender's loan model, and measure each fix.
+"""Step 1.3: reduce the bias in Example Lender's loan model, and measure each fix.
 
 Run it with `python main.py`. Every applicant is invented (see course_support/loans.py).
 """
@@ -10,7 +10,7 @@ from sklearn.preprocessing import StandardScaler
 
 from course_support.loans import Applications, make_applications, split
 
-# The same tolerance as lesson 2: the largest gap between two groups' rates that this team accepts.
+# The same tolerance as step 1.2: the largest gap between two groups' rates that this team accepts.
 TOLERANCE = 0.10
 
 # The probability from which the model approves, when one threshold is used for everyone. 0.5 is scikit-learn's
@@ -26,7 +26,7 @@ def train_model(train: Applications, weights: np.ndarray | None = None):
 
 
 def fairness_report(decisions: np.ndarray, would_repay: np.ndarray, group: np.ndarray) -> dict:
-    """Lesson 2's report: selection and true positive rates per group, and the two differences."""
+    """Step 1.2's report: selection and true positive rates per group, and the two differences."""
     names = sorted(str(name) for name in np.unique(group))
     selection = {name: float(decisions[group == name].mean()) for name in names}
     positive = {name: float(decisions[(group == name) & (would_repay == 1)].mean()) for name in names}

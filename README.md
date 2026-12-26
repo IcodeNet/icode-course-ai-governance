@@ -16,17 +16,17 @@ The examples follow an invented lender, called Example Lender, and its model tha
 
 | # | Lesson | The idea | You build | Status |
 |---|---|---|---|---|
-| – | Start here | The goal, the main terms and the path | A check of which questions one decision can answer | Written |
-| 1 | What AI governance is, and why it matters | Risk levels, owners and accountability | A risk register as code, with a check for gaps | Written |
-| 2 | Measuring bias | Fairness metrics: demographic parity and equal opportunity | A fairness report on invented loan decisions | Written |
-| 3 | Reducing bias | Reweighting and adjusting the decision threshold | The same report before and after each fix | Written |
-| 4 | Explaining decisions | Global and local explanations | Permutation importance and a one-applicant explanation | Coming next |
-| 5 | Model cards and datasheets | A one-page record of a model and its limits | A model card generated from code | Coming next |
-| 6 | The EU AI Act and UK rules in practice | Risk categories and required documents | A system mapped to its categories, with official sources | Coming next |
-| 7 | Privacy | UK GDPR basics and a data protection impact assessment (DPIA) | A filled-in DPIA and personal-data redaction | Coming next |
-| 8 | Governance in the pipeline | A release gate | A CI check that fails when fairness or documents fail | Coming next |
+| 0.1 | Start here | The goal, the main terms and the path | A check of which questions one decision can answer | Written |
+| 1.1 | What AI governance is, and why it matters | Risk levels, owners and accountability | A risk register as code, with a check for gaps | Written |
+| 1.2 | Measuring bias | Fairness metrics: demographic parity and equal opportunity | A fairness report on invented loan decisions | Written |
+| 1.3 | Reducing bias | Reweighting and adjusting the decision threshold | The same report before and after each fix | Written |
+| – | Explaining decisions | Global and local explanations | Permutation importance and a one-applicant explanation | Coming next |
+| – | Model cards and datasheets | A one-page record of a model and its limits | A model card generated from code | Coming next |
+| – | The EU AI Act and UK rules in practice | Risk categories and required documents | A system mapped to its categories, with official sources | Coming next |
+| – | Privacy | UK GDPR basics and a data protection impact assessment (DPIA) | A filled-in DPIA and personal-data redaction | Coming next |
+| – | Governance in the pipeline | A release gate | A CI check that fails when fairness or documents fail | Coming next |
 
-Module 1 (lessons 1 to 3) ends with a recap step, [Recap: what we learned](course/exercises/09/README.md), which goes back over what each lesson solved and what changes in production. It has no hands-on.
+The # column is the step number that the workshop shows: the module, a dot, and the step's place in the module. Planned lessons get theirs when they are written. Each module ends with a recap step: [Module 0's](course/exercises/04/README.md) is step 0.2 and [Module 1's](course/exercises/13/README.md) is step 1.4. Each goes back over what each step solved and what changes in production, and has no hands-on.
 
 ## Where this course fits
 
@@ -66,7 +66,7 @@ Each lesson ends with a program to run yourself:
 ```sh
 cd course
 source .venv/bin/activate                          # Windows: .venv\Scripts\activate
-cd .workshop/tracks/python/playgrounds/01          # the number of the lesson
+cd .workshop/tracks/python/playgrounds/10          # the step's folder: 10 for step 1.1
 python main.py
 ```
 

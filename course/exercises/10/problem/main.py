@@ -1,4 +1,4 @@
-"""Lesson 1: a risk register as code, for Example Lender's invented loan model.
+"""Step 1.1: a risk register as code, for Example Lender's invented loan model.
 
 Run it with `python main.py`.
 """
@@ -37,7 +37,7 @@ REGISTER = [
         "Head of Lending",
         likelihood=4,
         impact=5,
-        controls=("Fairness test on every release (lesson 2)",),
+        controls=("Fairness test on every release (step 1.2)",),
     ),
     Risk(
         "R2",

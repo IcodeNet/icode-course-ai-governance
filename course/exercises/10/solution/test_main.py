@@ -1,4 +1,4 @@
-"""Tests for lesson 1. They use invented risks only."""
+"""Tests for step 1.1. They use invented risks only."""
 
 import pytest
 

@@ -2,7 +2,7 @@
 
 ## Concept
 
-Lesson 1 ended with Example Lender's top risk, R1: good applicants in one group may be refused more often. Its control was "a fairness test on every release", and nobody has written it yet. A risk you cannot measure is a risk you cannot manage, so this lesson turns R1 into numbers.
+Step 1.1 ended with Example Lender's top risk, R1: good applicants in one group may be refused more often. Its control was "a fairness test on every release", and nobody has written it yet. A risk you cannot measure is a risk you cannot manage, so this lesson turns R1 into numbers.
 
 Example Lender has only one source of training data: its own past decisions. Those decisions were made by people, and they were harder on group B than on equally good applicants from group A. The model you train never sees the group. You will find out whether it is fair anyway.
 
@@ -101,12 +101,12 @@ explanation: >-
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/02
+cd .workshop/tracks/python/playgrounds/11
 python main.py
 ```
 
-The model is about 80% right about who would repay, and it approves group A far more often: about 56% against 22%. Worse, of the applicants who would repay, it approves 87% in group A and only 39% in group B. Both differences are over the tolerance. The model is even harder on group B than the past decisions were, because it learnt the pattern through the area score and applied it to everyone. **Experiment:** in `train_model`, train on `train.would_repay` instead of `train.approved` and run it again. Both gaps fall inside the tolerance, and accuracy rises to about 87%, because the bias was in the past decisions, not in who repays. A real lender cannot do this, because it only has its past decisions, so lesson 3 works on the training and the decision instead.
+The model is about 80% right about who would repay, and it approves group A far more often: about 56% against 22%. Worse, of the applicants who would repay, it approves 87% in group A and only 39% in group B. Both differences are over the tolerance. The model is even harder on group B than the past decisions were, because it learnt the pattern through the area score and applied it to everyone. **Experiment:** in `train_model`, train on `train.would_repay` instead of `train.approved` and run it again. Both gaps fall inside the tolerance, and accuracy rises to about 87%, because the bias was in the past decisions, not in who repays. A real lender cannot do this, because it only has its past decisions, so step 1.3 works on the training and the decision instead.
 
 ## Recap and next
 
-You measured the bias that lesson 1 listed as risk R1: a selection rate and a true positive rate per group, the two differences, and a tolerance that makes the result pass or fail. The model never saw the group and was unfair anyway. **Next:** lesson 3 reduces the gap, by reweighting the training data and by adjusting the decision threshold, and measures each fix with today's report.
+You measured the bias that step 1.1 listed as risk R1: a selection rate and a true positive rate per group, the two differences, and a tolerance that makes the result pass or fail. The model never saw the group and was unfair anyway. **Next:** step 1.3 reduces the gap, by reweighting the training data and by adjusting the decision threshold, and measures each fix with today's report.

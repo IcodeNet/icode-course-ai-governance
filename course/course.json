@@ -30,6 +30,13 @@
           "steps": [
             "00"
           ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "04"
+          ]
         }
       ]
     },
@@ -41,28 +48,28 @@
           "id": "what-ai-governance-is",
           "title": "What AI governance is, and why it matters",
           "steps": [
-            "01"
+            "10"
           ]
         },
         {
           "id": "measuring-bias",
           "title": "Measuring bias",
           "steps": [
-            "02"
+            "11"
           ]
         },
         {
           "id": "reducing-bias",
           "title": "Reducing bias",
           "steps": [
-            "03"
+            "12"
           ]
         },
         {
           "id": "module-recap",
           "title": "Recap: what we learned",
           "steps": [
-            "09"
+            "13"
           ]
         }
       ]

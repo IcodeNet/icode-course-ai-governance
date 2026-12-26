@@ -9,17 +9,17 @@ An AI system can work well on average and still treat some people unfairly, and 
 **How it runs.** The examples follow an invented lender, called Example Lender, and its model that approves or refuses personal loans. Every applicant is made up by a program with a fixed seed, so no row describes a real person. Everything runs on your own computer, offline and at no cost, with [scikit-learn](https://scikit-learn.org/stable/), a free Python library for classic machine learning.
 
 ```text
-Start here    one decision, and the questions it cannot answer
-Lesson 1      what governance is: risks, owners, a register
-Lessons 2-3   fairness: measure a bias, then reduce it
-Lessons 4-5   explain a decision; write a model card
-Lessons 6-7   the rules: EU AI Act, UK GDPR, an impact assessment
-Lesson 8      governance in the pipeline: a release gate in CI
+Module 0      start here: one decision, and the questions it cannot answer
+Module 1      what governance is: risks, owners, a register (step 1.1)
+              fairness: measure a bias, then reduce it (steps 1.2 and 1.3)
+Planned       explain a decision; write a model card
+Planned       the rules: EU AI Act, UK GDPR, an impact assessment
+Planned       governance in the pipeline: a release gate in CI
 ```
 
-Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
+Modules 0 and 1 are written. The later lessons are planned, and their modules are numbered when they are written.
 
-**What you need to know first:** simple Python (functions, lists, dictionaries and small classes). You need no machine learning: lesson 2 trains its one model in three lines and explains each one. You need no legal training either. This course explains what the rules ask in plain English, and it is not legal advice.
+**What you need to know first:** simple Python (functions, lists, dictionaries and small classes). You need no machine learning: step 1.2 trains its one model in three lines and explains each one. You need no legal training either. This course explains what the rules ask in plain English, and it is not legal advice.
 
 **New to Icode Workshop?** Watch how it works before you go on: the [short video](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-90s.mp4) (1 minute 24 seconds) or the [full tour](https://cdn.jsdelivr.net/gh/IcodeNet/Icode-workshop@bd0797be1fec09676fd2e42664b6fc4026d1062d/docs/video/workshop-how-it-works-3min.mp4) (3 minutes 20 seconds). Both show how to read a lesson, run the tests, reset your code and compare it with the solution. They are filmed in another iCode course, so the lessons look different and the buttons are the same. The voice is AI-generated, and [captions](https://github.com/IcodeNet/Icode-workshop/tree/main/docs/video) are available.
 
@@ -37,16 +37,16 @@ Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
 
 **AI governance** is the whole set of decisions, roles and checks around an AI system: who may build it, what it may be used for, what is tested before it goes live, and who watches it afterwards. It is not a document written once. It is a habit, and the best place for most of it is in code and tests, where it runs every time.
 
-**Accountability** means one named person or role answers for the system. A model cannot be accountable, and neither can "everyone". Lesson 1 gives every risk an owner.
+**Accountability** means one named person or role answers for the system. A model cannot be accountable, and neither can "everyone". Step 1.1 gives every risk an owner.
 
-**Bias** here means results that are systematically worse for some groups of people. The groups that matter most are those defined by a **protected characteristic**: a fact about a person, such as age, sex, race or disability, that the law says must not be the reason for worse treatment. In the UK, the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) lists them. Bias usually arrives through the data, not through anyone's intention: a model trained on past human decisions learns their habits, unfair ones included. Lessons 2 and 3 measure it and reduce it.
+**Bias** here means results that are systematically worse for some groups of people. The groups that matter most are those defined by a **protected characteristic**: a fact about a person, such as age, sex, race or disability, that the law says must not be the reason for worse treatment. In the UK, the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) lists them. Bias usually arrives through the data, not through anyone's intention: a model trained on past human decisions learns their habits, unfair ones included. Steps 1.2 and 1.3 measure it and reduce it.
 
-**Explainability** is being able to say why a model reached a decision, both in general (which facts matter most) and for one person (what changed this score). Lesson 4 teaches both.
+**Explainability** is being able to say why a model reached a decision, both in general (which facts matter most) and for one person (what changed this score). The planned lesson on explaining decisions teaches both.
 
 **Compliance** is following the rules that apply. For AI in the UK and Europe, the main ones are:
 
-- the [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), the European Union's law on AI. It sorts systems by risk, and a system that judges whether a person can have credit is one of its **high-risk** uses. Lesson 6 maps a system to its categories.
-- [UK GDPR](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/), the UK's data protection law, which covers any system that uses personal data. The UK's regulator for it, the Information Commissioner's Office (ICO), publishes [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/). Lesson 7 fills in a data protection impact assessment (DPIA), the record of what could go wrong with people's data and what you do about it.
+- the [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), the European Union's law on AI. It sorts systems by risk, and a system that judges whether a person can have credit is one of its **high-risk** uses. The planned lesson on the EU AI Act and UK rules maps a system to its categories.
+- [UK GDPR](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/), the UK's data protection law, which covers any system that uses personal data. The UK's regulator for it, the Information Commissioner's Office (ICO), publishes [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/). The planned lesson on privacy fills in a data protection impact assessment (DPIA), the record of what could go wrong with people's data and what you do about it.
 
 **Why it matters.** Three reasons, from the least to the most important:
 
@@ -66,7 +66,7 @@ Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
 
 None of them is required first. This course teaches the little machine learning that it needs, and points back to the others when they help. At the end, the evidence pack that you build is what you repeat for the systems from those courses.
 
-**What this course does not promise.** No test proves that a system is fair in every sense. Different definitions of fairness can conflict, and lesson 2 shows why. You will learn to choose a definition on purpose, measure it, write down the choice, and repeat the check on every release.
+**What this course does not promise.** No test proves that a system is fair in every sense. Different definitions of fairness can conflict, and step 1.2 shows why. You will learn to choose a definition on purpose, measure it, write down the choice, and repeat the check on every release.
 
 ## Check questions
 
@@ -93,7 +93,7 @@ options:
 answer: It learnt from past decisions, and those decisions were harder on one group
 explanation: >-
   A model copies the patterns in its training data, unfair ones included. It can even rebuild a group it never sees,
-  from other facts that are linked to the group. Lesson 2 shows this happening.
+  from other facts that are linked to the group. Step 1.2 shows this happening.
 ```
 
 ```question
@@ -115,7 +115,7 @@ prompt: In your own words, why does this course put governance checks in code an
 answer: A document is written once and goes out of date. A check in code runs on every change, so a new model that is less fair, or a missing record, is caught before it is released.
 explanation: >-
   Documents still matter, because people read them. The best records are generated from the same code that the
-  checks run, so the two cannot drift apart. Lessons 5 and 8 do exactly that.
+  checks run, so the two cannot drift apart. The planned lessons on model cards and the release gate do exactly that.
 ```
 
 ## Hands-on
@@ -139,4 +139,4 @@ On Windows, activate with `.venv\Scripts\activate`. The decision answers none of
 
 ## Recap and next
 
-You know the goal of the course, the five terms and where it sits on the path. You also saw that a record of inputs, score and outcome answers none of the questions people ask. **Next:** lesson 1 starts with the first of them, who is accountable, and builds a risk register in code.
+You know the goal of the course, the five terms and where it sits on the path. You also saw that a record of inputs, score and outcome answers none of the questions people ask. **Next:** the Module 0 recap, then step 1.1, which starts with the first of them, who is accountable, and builds a risk register in code.

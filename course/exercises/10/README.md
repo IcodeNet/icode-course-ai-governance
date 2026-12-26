@@ -8,7 +8,7 @@ The tool for that is a **risk register**: a list of the things that could go wro
 
 ## Theory
 
-**A risk** is something that could go wrong, and the harm it would do. "The model is biased" is too vague to act on. A useful risk says who is hurt and how: "applicants from a protected group lose access to credit they would repay". That sentence tells you what to test (lesson 2) and who to ask whether a fix worked.
+**A risk** is something that could go wrong, and the harm it would do. "The model is biased" is too vague to act on. A useful risk says who is hurt and how: "applicants from a protected group lose access to credit they would repay". That sentence tells you what to test (step 1.2) and who to ask whether a fix worked.
 
 **Likelihood and impact.** Each risk gets two scores, each from 1 to 5:
 
@@ -28,7 +28,7 @@ Multiplying them gives a **risk score** from 1 to 25, and the score falls into a
 
 **Risk tiers in the rules.** Laws and standards sort AI systems by risk too, at the level of the whole system rather than each thing that could go wrong:
 
-- The [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) has four levels: **unacceptable** uses that are banned, **high-risk** uses with strict duties, uses with duties to tell people they are dealing with AI, and **minimal-risk** uses with no extra duties. Its Annex III lists checking a person's creditworthiness as high-risk, so Example Lender's model is in the strictest permitted level. The Act was amended in 2026 by the [Digital Omnibus on AI](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), so always read the current consolidated text for dates. Lesson 6 maps a system to these levels properly.
+- The [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) has four levels: **unacceptable** uses that are banned, **high-risk** uses with strict duties, uses with duties to tell people they are dealing with AI, and **minimal-risk** uses with no extra duties. Its Annex III lists checking a person's creditworthiness as high-risk, so Example Lender's model is in the strictest permitted level. The Act was amended in 2026 by the [Digital Omnibus on AI](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), so always read the current consolidated text for dates. The planned lesson on the EU AI Act and UK rules maps a system to these levels properly.
 - The UK has no single AI law. Existing regulators apply existing law, such as UK GDPR and the Equality Act 2010, to AI in their own areas.
 - The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), from the US standards institute, is a free and widely used guide. Its first function, **Govern**, is about exactly this lesson: roles, accountability and a culture of managing risk.
 
@@ -100,12 +100,12 @@ Press **Run tests**, and use **Compare** when you are stuck.
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/01
+cd .workshop/tracks/python/playgrounds/10
 python main.py
 ```
 
-The table is sorted by score, and the check finds one problem: R4, using the model for a purpose it was not built for, has no owner. **Experiment:** give R4 an owner and run it again. Then raise R2's likelihood to 4. Its score becomes 16, it turns high, and the check now asks for a control, because nobody can explain a refusal yet. Lesson 4 is that control.
+The table is sorted by score, and the check finds one problem: R4, using the model for a purpose it was not built for, has no owner. **Experiment:** give R4 an owner and run it again. Then raise R2's likelihood to 4. Its score becomes 16, it turns high, and the check now asks for a control, because nobody can explain a refusal yet. The planned lesson on explaining decisions is that control.
 
 ## Recap and next
 
-You wrote a risk register as code: each risk has a harm, a score, a band, an owner and its controls, and a check finds the gaps. The top risk, R1, says that good applicants in one group may be refused more often, and its control is "a fairness test on every release". **Next:** lesson 2 writes that test, on Example Lender's invented applications.
+You wrote a risk register as code: each risk has a harm, a score, a band, an owner and its controls, and a check finds the gaps. The top risk, R1, says that good applicants in one group may be refused more often, and its control is "a fairness test on every release". **Next:** step 1.2 writes that test, on Example Lender's invented applications.

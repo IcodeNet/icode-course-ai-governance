@@ -1,4 +1,4 @@
-"""Tests for lesson 2. They use small hand-made arrays and the invented loan data."""
+"""Tests for step 1.2. They use small hand-made arrays and the invented loan data."""
 
 import numpy as np
 import pytest

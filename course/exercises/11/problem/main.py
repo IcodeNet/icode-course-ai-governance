@@ -1,4 +1,4 @@
-"""Lesson 2: measure whether Example Lender's loan model treats two groups alike.
+"""Step 1.2: measure whether Example Lender's loan model treats two groups alike.
 
 Run it with `python main.py`. Every applicant is invented (see course_support/loans.py).
 """
